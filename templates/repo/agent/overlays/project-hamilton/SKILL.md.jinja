@@ -1,0 +1,26 @@
+---
+name: project-hamilton
+description: Use for repository-specific Apache Hamilton conventions in {{ project_name }}.
+---
+
+# {{ project_name }} Hamilton Overlay
+
+{% if uses_hamilton -%}
+## Status
+
+Applicable: this project uses Apache Hamilton.
+
+## Rules
+
+1. Record project-specific DAG modules, adapters, and execution entry points here.
+2. Keep reusable Hamilton design guidance in the installed APM package.
+3. Document any project-specific I/O boundaries in `agent/architecture.md`.
+{% else -%}
+## Status
+
+Inactive: this project does not currently use Apache Hamilton. Keep this placeholder for future adoption or remove it after reviewing the generated scaffold.
+{% endif %}
+
+## Verification
+
+When applicable, run direct node tests and the project's representative DAG execution checks.

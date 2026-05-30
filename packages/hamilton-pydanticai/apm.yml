@@ -1,0 +1,8 @@
+name: hamilton-pydanticai
+version: 0.1.0
+
+dependencies:
+  apm:
+    - your-org/agent-kit/packages/python-ai#v0.1.0
+    - your-org/agent-kit/packages/hamilton#v0.1.0
+

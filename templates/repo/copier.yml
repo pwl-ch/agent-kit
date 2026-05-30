@@ -1,0 +1,45 @@
+project_name:
+  type: str
+  help: Project name used in generated agent context files.
+
+language:
+  type: str
+  default: python
+  help: Primary project language.
+
+package_manager:
+  type: str
+  default: uv
+  help: Package manager used by this project.
+
+test_runner:
+  type: str
+  default: pytest
+  help: Test command or test runner used by this project.
+
+uses_hamilton:
+  type: bool
+  default: true
+  help: Does this project use Apache Hamilton?
+
+uses_pydantic_ai:
+  type: bool
+  default: true
+  help: Does this project use PydanticAI?
+
+apm_pack:
+  type: str
+  default: hamilton-pydanticai
+  choices:
+    - baseline
+    - tdd
+    - python
+    - hamilton
+    - pydantic-ai
+    - python-ai
+    - hamilton-pydanticai
+  help: Reusable APM package installed by the generated manifest.
+
+_exclude:
+  - copier.yml
+  - github-copilot-instructions.md

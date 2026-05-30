@@ -1,0 +1,16 @@
+# Agent Context Router: {{ project_name }}
+
+Read local context in this order:
+
+1. Current user instruction
+2. Local project overlays under `agent/overlays/`
+3. Project docs under `agent/`
+4. Installed APM skills and instructions
+5. Global or default agent behavior
+
+Start with:
+
+- `agent/project.md`
+- `agent/commands.md`
+- `agent/architecture.md`
+- `agent/overlays/`

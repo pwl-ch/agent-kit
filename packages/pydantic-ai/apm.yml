@@ -1,0 +1,7 @@
+name: pydantic-ai
+version: 0.1.0
+
+dependencies:
+  apm:
+    - your-org/agent-kit/packages/python#v0.1.0
+

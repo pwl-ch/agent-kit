@@ -1,0 +1,7 @@
+source_type: github
+repo: apache/hamilton
+path: .claude-plugin/skills/core/SKILL.md
+ref: main
+license: apache-2.0
+notes: "Vendored manually or used as reference; verify current content before updating."
+
